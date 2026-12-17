@@ -1,0 +1,2 @@
+# Anamoly-detection-in-rail-control-communication-system-via-deep-sequence-modelling-
+In modern railway communication systems, ensuring secure and reliable data exchange is essential for maintaining operational safety and efficiency. Critical processes such as signal transmission, train coordination, and automated control systems continuously generate large volumes of textual and event-driven communication data. 
